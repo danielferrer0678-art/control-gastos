@@ -11,7 +11,6 @@ st.set_page_config(
     page_title="Control de Gastos y Deudas", page_icon="💰", layout="wide"
 )
 
-# ---------- ESTILOS CSS GENERALES ----------
 st.markdown(
     """
     <style>
